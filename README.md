@@ -7,7 +7,7 @@ no phone frame, no fake status bar.
 
 ## Deploy to Vercel (import from GitHub)
 
-1. In Vercel, click **Add New → Project → Import Git Repository**.
+1. In Vercel, click **Add New Project Import Git Repository**.
 2. Choose **habib-ahmed-code/powerbox-beckenham** (private repo).
 3. Framework Preset: **Vite** (auto-detected).
 4. Build Command: `npm run build`: Output Directory: `dist`.
