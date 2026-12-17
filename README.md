@@ -37,4 +37,4 @@ npm run preview # serve the production build
 - Payments are a Stripe UK checkout mock in this prototype: no real
  charges are made.
  
-.......
+
